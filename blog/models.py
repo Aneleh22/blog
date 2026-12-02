@@ -56,7 +56,7 @@ class User(AbstractUser):
     def image_url(self):
         if self.image and hasattr(self.image, 'url'):
             return self.image.url
-        return static('img/anonimous.jpg')
+        return static('img/anonimous.png')
 
     class Meta:
         verbose_name = 'Usuário'

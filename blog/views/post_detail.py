@@ -41,8 +41,13 @@ def post_detail(request, id):
         messages.error(request, 'Os comentários estão desativados neste post.')
         return redirect(request.path)
 
-    return render(request, 'post_detail.html', {
+    return render(
+    request,
+    'post_detail.html',
+    {
         'post': post,
-        'comments': comments,
-        'form': form,
-    })
+        'comments': comments,                                                    
+        'form': form,                                                            
+        'page_title': post.title                                                 
+    }
+)
