@@ -1,13 +1,17 @@
-# blog/views/profile.py
+# blog\views\profile.py
+
 from django.contrib.auth.decorators import login_required
-from django.shortcuts import render
+from django.shortcuts import render, redirect
+from django.contrib import messages
+from blog.forms import ProfileForm
 from django.contrib.auth.views import PasswordChangeView as BasePasswordChangeView
 from django.contrib.messages.views import SuccessMessageMixin
 from django.urls import reverse_lazy
 
 
-@login_required        # exige que o usuário esteja autenticado para acessar a página
+@login_required
 def profile(request):
+
     # Usuário autenticado
     user = request.user
 
@@ -26,7 +30,7 @@ def edit_profile(request):
     # Recebe os dados do usuário logado
     user = request.user
 
-    # Recebe os dados do model do formulário
+    # Recebe os dados do model para preencher o formulário
     form = ProfileForm(
         request.POST or None,
         request.FILES or None,
@@ -42,7 +46,7 @@ def edit_profile(request):
             messages.success(request, 'Perfil atualizado com sucesso!')
             return redirect('profile')
 
-    # Mostra o formulário ainda não enviado e preenchido
+    # Mostra o formulário ainda não enviado, já preenchido
     return render(
         request,
         'edit_profile.html',
