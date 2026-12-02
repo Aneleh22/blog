@@ -151,12 +151,10 @@
                         </div>
                     </form>
                 </div>
-                <div class="modal-footer justify-content-center">
-                    <small class="text-muted">Ainda não tem cadastro? Em breve!</small>
-                </div>
+               <div class="modal-footer justify-content-center">
+                    <p>Esqueceu a senha? <a href="{% url 'password_reset' %}">Clique aqui!</a></p>
+                    <p>Ainda não se cadastrou? <a href="{% url 'register' %}">Clique aqui!</a></p>
             </div>
-        </div>
-    </div>
     
     <script src="{% static 'js/script.js' %}"></script>
 

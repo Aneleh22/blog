@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
+    'django.contrib.sites',
 ]
 
 MIDDLEWARE = [
@@ -137,3 +138,5 @@ AUTH_USER_MODEL = 'blog.User'
 
 #informa ao Django que a página inicial é a home
 LOGIN_URL = 'home'
+
+SITE_ID = 1
