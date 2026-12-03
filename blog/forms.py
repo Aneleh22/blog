@@ -12,7 +12,7 @@ class ProfileForm(forms.ModelForm):
         label='Foto de perfil',
         required=False,
         validators=[FileExtensionValidator(allowed_extensions=['jpg', 'jpeg', 'png', 'webp'])],
-        widget=forms.ClearableFileInput(attrs={'class': 'form-control', 'accept': '.jpg,.jpeg,.png,.webp'})
+        widget=forms.ClearableFileInput(attrs={'class': 'form-control', 'accept': '.,.jpeg,.png,.webp'})
     )
 
     def clean_image(self):
@@ -38,7 +38,7 @@ class RegisterForm(UserCreationForm):
         label='Foto de perfil',
         required=False,
         validators=[FileExtensionValidator(allowed_extensions=['jpg', 'jpeg', 'png', 'webp'])],
-        widget=forms.ClearableFileInput(attrs={'class': 'form-control', 'accept': '.jpg,.jpeg,.png,.webp'})
+        widget=forms.ClearableFileInput(attrs={'class': 'form-control', 'accept': '.,.jpeg,.png,.webp'})
     )
 
     email = forms.EmailField(
