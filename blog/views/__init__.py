@@ -6,3 +6,6 @@ from .post_detail import post_detail
 from .login import login_view
 from .profile import profile, edit_profile, PasswordChangeView
 from .register import register
+from .about_author import about_author
+from .about_website import about_website
+from .policies import policies

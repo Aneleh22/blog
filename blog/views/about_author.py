@@ -1,0 +1,9 @@
+from django.conf import settings
+from django.shortcuts import redirect, render
+
+def about_author(request):
+    context = {
+        "page_title": "Sobre a Autora",
+    }
+
+    return render(request, "about_author.html", context)

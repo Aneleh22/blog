@@ -1,6 +1,6 @@
 // Fecha os alerts após 10 segundos
 document.querySelectorAll('.alert-dismissible').forEach(alert => {
-    setTimeout(() => { bootstrap.Alert.getOrCreateInstance(alert).close(); }, 10000);
+    setTimeout(() => { bootstrap.Alert.getOrCreateInstance(alert).close(); }, 20000);
 });
 
 // Exibe o modal de login quando solicitado por redirecionamento

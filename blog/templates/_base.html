@@ -31,9 +31,9 @@
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Sobre</a>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#about_site">Sobre o site</a></li>
-                            <li><a class="dropdown-item" href="#about_author">Sobre o autor</a></li>
-                            <li><a class="dropdown-item" href="#policies">Políticas de privacidade</a></li>
+                            <li><a class="dropdown-item" href="{% url 'about_website' %}">Sobre o site</a></li>
+                            <li><a class="dropdown-item" href="{% url 'about_author' %}">Sobre a Autora</a></li>
+                            <li><a class="dropdown-item" href="{% url 'policies' %}">Políticas de privacidade</a></li>
                             <li>
                                 <hr class="dropdown-divider">
                             </li>
@@ -131,10 +131,10 @@
             <div class="p-2 mt-2">
                 <h5>Acesso rápido</h5>
                 <nav class="d-flex flex-column lh-lg">
-                    <a href="#about_site"><i class="bi bi-patch-question-fill"></i> <span>O que somos</span></a>
-                    <a href="#about_author"><i class="bi bi-person-badge-fill"></i> <span>Quem somos</span></a>
+                    <a href="{% url 'about_website' %}"><i class="bi bi-patch-question-fill"></i> <span>O que somos</span></a>
+                    <a href="{% url 'about_author' %}"><i class="bi bi-person-badge-fill"></i> <span>Quem somos</span></a>
                     <a href="{% url 'contacts' %}"><i class="bi bi-chat-dots-fill"></i> <span>Faça Contato</span></a>
-                    <a href="#policies"><i class="bi bi-person-lock"></i> <span>Sua privacidade</span></a>
+                    <a href="{% url 'policies' %}"><i class="bi bi-person-lock"></i> <span>Sua privacidade</span></a>
                 </nav>
             </div>
         </div>
