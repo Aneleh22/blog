@@ -12,8 +12,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Quick-start development settings - unsuitable for production
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-xklr7@edcpm#^2n813i0!*)*47)4(%=&7e#2_do32lof(iol0c'
-
+SECRET_KEY = os.getenv('SECRET_KEY', '')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
@@ -156,3 +155,9 @@ LOGIN_URL = 'home'
 
 # Id do site (Blog) para personalizar o nome nos e-mails
 SITE_ID = 1
+
+# Proprietário, listado na mensagem de copyright no rodapé
+OWNERNAME = 'Ana Freitas'
+
+# Intervalo mínimo entre duas contagens de visualização do mesmo post em minutos
+VIEW_INTERVAL = 30
