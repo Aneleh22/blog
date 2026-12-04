@@ -12,3 +12,12 @@ def site_globals(request):
         'site_name': site.name,         # Nome do site
         'site_domain': site.domain,     # Domínio do site
     }
+
+
+
+# Todas as chaves declaradas aqui são contextos globais para todos os templates.
+
+# Nome do proprietário(a) do site
+# Se `False`, `<aside>` é ocultado
+# Nome do site
+# Domínio do site
