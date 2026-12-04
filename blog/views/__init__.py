@@ -9,3 +9,4 @@ from .register import register
 from .about_author import about_author
 from .about_website import about_website
 from .policies import policies
+from .search import search

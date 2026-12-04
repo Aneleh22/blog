@@ -5,3 +5,15 @@
     <p> Escreve aqui a politicas de privacidade do site </p>
 </section>    
 {% endblock %}
+
+ {% block aside %} 
+
+<h3><i class="bi bi-plus-lg"></i> Sobre</h3>
+<div class="list-group mt-3">
+    <a href="{% url 'home' %}" class="list-group-item list-group-item-action">Home</a>
+    <a href="{% url 'about_website' %}" class="list-group-item list-group-item-action">Sobre o Site</a>
+    <a href="{% url 'about_author' %}" class="list-group-item list-group-item-action">Sobre o Autor</a>
+    <a href="{% url 'policies' %}" class="list-group-item list-group-item-action">Políticas de Privacidade</a>
+</div>
+
+{% endblock %} 
