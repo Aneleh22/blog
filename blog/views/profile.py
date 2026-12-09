@@ -21,7 +21,7 @@ def profile(request):
     return render(request, 'profile.html', {
     'user': user,
     'posts': posts,
-    'page_title': f"Perfil de {user.username}"                                    
+    'page_title': f"Perfil de {user.username}"                               
 })
 
 
