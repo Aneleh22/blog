@@ -1,22 +1,18 @@
 # core\settings.py
-
+ 
 from pathlib import Path
 import os
 from dotenv import load_dotenv
-
-load_dotenv()
-
-# Build paths inside the project like this: BASE_DIR / 'subdir'.
+ 
 BASE_DIR = Path(__file__).resolve().parent.parent
-
-# Quick-start development settings - unsuitable for production
-
-# SECURITY WARNING: keep the secret key used in production secret!
+ 
+load_dotenv(BASE_DIR / '.env')
+ 
 SECRET_KEY = os.getenv('SECRET_KEY', '')
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
-
-ALLOWED_HOSTS = []
+ 
+DEBUG = os.getenv('DEBUG', '0') == '1'
+ 
+ALLOWED_HOSTS = os.getenv('ALLOWED_HOSTS', 'localhost,127.0.0.1').split(',')
 
 
 # Application definition
@@ -109,6 +105,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
 STATIC_URL = 'static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 # Localização dos arquivos enviados pelos usuários (uploads)
 
@@ -161,3 +158,7 @@ OWNERNAME = 'Ana Freitas'
 
 # Intervalo mínimo entre duas contagens de visualização do mesmo post em minutos
 VIEW_INTERVAL = 30
+
+if not DEBUG:
+    CSRF_COOKIE_SECURE = True
+    SESSION_COOKIE_SECURE = True
