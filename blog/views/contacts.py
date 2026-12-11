@@ -53,6 +53,7 @@ def contacts(request):
             'form': form,
             'page_title': 'Faça Contato',
             'hide_aside' : True,      
-            'show_aside' : True,                                      
+            'show_aside' : True,  
+            'hide_footer_top' : True,                                    
         }
     )

@@ -57,7 +57,8 @@ def edit_profile(request):
         'form': form,
         'page_title': f"Editar {user.username}",
         'show_aside': False,
-        'hide_aside' : False,                                
+        'hide_aside' : False,
+        'hide_footer_top' : True,                                
     }
 
 )
@@ -71,6 +72,7 @@ class PasswordChangeView(SuccessMessageMixin, BasePasswordChangeView):
     def get_context_data(self, **kwargs):                                    
         context = super().get_context_data(**kwargs)                         
         context['page_title'] = 'Alterar Senha'
-        context['show_aside'] = False
-        context['hide_aside'] = False                            
+        context['show_aside'] = False,
+        context['hide_aside'] = False, 
+        context['hide_footer_top'] = False, 
         return context                                
