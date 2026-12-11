@@ -51,6 +51,8 @@ def contacts(request):
         'contacts.html',
         {
             'form': form,
-            'page_title': 'Faça Contato'                                             
+            'page_title': 'Faça Contato',
+            'hide_aside' : True,      
+            'show_aside' : True,                                      
         }
     )

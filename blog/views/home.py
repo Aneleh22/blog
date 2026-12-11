@@ -17,5 +17,6 @@ def home(request):
             'posts': posts,                  # Todos os post filtrados
             'total_posts': posts.count(),    # Quantos post recebemos
             'show_aside': False,             # Oculta a <aside> da página
+            'hide_aside' : False,
         }
     )

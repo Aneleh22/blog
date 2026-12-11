@@ -111,7 +111,7 @@
             {% block content %}{% endblock %}
         </div>
         {% if show_aside %}
-        <div class="main-aside p-3 bg-dark-subtle">
+        <div class ="main-aside p-3 bg-dark-subtle {% if hide_aside %}hide-aside-mobile{% endif %}">
             {% block aside %}{% endblock %}
         </div>
         {% endif %}

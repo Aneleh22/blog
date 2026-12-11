@@ -23,4 +23,6 @@ def search(request):
         'q': q,
         'posts': posts,
         'page_title': 'Resultados da Pesquisa',
+        'show_aside' : False,
+        'hide_aside' : False,
     })

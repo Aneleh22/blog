@@ -21,6 +21,8 @@ def profile(request):
     return render(request, 'profile.html', {
     'user': user,
     'posts': posts,
+    'show_aside' : False,
+    'hide_aside' : False,
     'page_title': f"Perfil de {user.username}"                               
 })
 
@@ -53,7 +55,9 @@ def edit_profile(request):
     'edit_profile.html',
     {
         'form': form,
-        'page_title': f"Editar {user.username}"                                 
+        'page_title': f"Editar {user.username}",
+        'show_aside': False,
+        'hide_aside' : False,                                
     }
 
 )
@@ -66,5 +70,7 @@ class PasswordChangeView(SuccessMessageMixin, BasePasswordChangeView):
     
     def get_context_data(self, **kwargs):                                    
         context = super().get_context_data(**kwargs)                         
-        context['page_title'] = 'Alterar Senha'                              
+        context['page_title'] = 'Alterar Senha'
+        context['show_aside'] = False
+        context['hide_aside'] = False                            
         return context                                
