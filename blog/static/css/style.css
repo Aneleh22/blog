@@ -1,15 +1,15 @@
-body { background-color: rgb(23, 91, 94); }
+body { background-color: rgb(223, 220, 220); }
 a { color: steelblue; text-decoration: none; }
-a:hover { color: orangered; }
-body>header { background-color: orange; margin-top: 4.5rem; }
+a:hover { color: rgb(250, 142, 156); }
+body>header { background-color: rgb(250, 142, 156); margin-top: 4.5rem; }
 body>header i { font-size: 4rem; }
 body>main { margin-top: .8rem; }
 body>footer { margin-top: .7rem; }
 .navbar-brand { font-size: 1.5rem; }
 .footer-top a { color: rgb(132, 191, 240); text-decoration: none; margin-left: .7rem; }
-.footer-top a:hover { color: var(--bs-warning); }
+.footer-top a:hover { color: rgb(250, 142, 156); }
 .footer-botton a { color: var(--bs-light); }
-.footer-botton a:hover { color: var(--bs-warning); }
+.footer-botton a:hover { color:pink; }
 .main-article-section { border-radius: .4rem; }
 .main-aside { border-radius: .4rem; }
 .login-out { border-top: 1px dotted grey; border-bottom: 1px dotted grey; }
