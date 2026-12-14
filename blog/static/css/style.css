@@ -54,3 +54,52 @@ body>footer { margin-top: .7rem; }
         display: none !important;
     }
 }
+
+/* Aside tem vantagem na cor padrão do bootstrap */
+.list-group-item.social-facebook{
+    --bs-list-group-color: #1877f2;
+    color: #1877f2 !important;
+}
+
+.list-group-item.social-instagram{
+    --bs-list-group-color: #cc3568;
+    color: #cc3568 !important;
+}
+.list-group-item.social-youtube{
+    --bs-list-group-color: #f83e3e;
+    color: #f83e3e !important;
+}
+
+
+.list-group-item.social-github{
+    --bs-list-group-color: #24292f;
+    color: #24292f !important;  
+}
+
+
+/* Muda a cor do ícone e o texto juntos */
+.footer-top a.social-facebook,
+.footer-top a.social-facebook:hover{
+    color: #1877f2; 
+}
+
+.footer-top a.social-instagram 
+.footer-top a.social-instagram:hover{
+    color: #cc3568;
+}
+
+.footer-top a.social-youtube 
+.footer-top a.social-youtube:hover{
+    color: #f83e3e;
+}
+
+.footer-top a.social-github 
+.footer-top a.social-github:hover{ 
+    color: #f5f5f5;
+}
+
+/* sublinhado ao passar o mouse no texto do footer */
+.footer-top a:hover span {
+    text-decoration: underline;
+}
+
